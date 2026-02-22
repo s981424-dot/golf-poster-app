@@ -410,10 +410,9 @@ export default function App() {
           <div ref={previewRef} className="w-[800px] flex flex-col bg-white">
 
             {/* Header / Branding */}
-            <div className="bg-emerald-900 py-3 text-center text-white relative overflow-hidden">
+            <div className="bg-emerald-900 py-6 text-center text-white relative overflow-hidden">
               <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
-              <h2 className="text-3xl font-extrabold tracking-widest uppercase relative z-10 font-[serif]">HANATOUR GOLF</h2>
-              <p className="text-emerald-200 mt-1 text-sm tracking-[0.2em] font-light relative z-10">PREMIUM COLLECTION</p>
+              <h2 className="text-3xl font-extrabold tracking-widest uppercase relative z-10 font-[serif]">PREMIUM GOLF COLLECTION</h2>
             </div>
 
             {/* SECTIONS LIST */}
